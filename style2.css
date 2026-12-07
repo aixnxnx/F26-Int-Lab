@@ -2,7 +2,13 @@
     margin:0;
     box-sizing: content-box;
     padding:0;
-    cursor:default;
+    cursor:none;
+}
+body {
+    position: relative;
+    min-height: 100vh;
+    background-color: black;
+    overflow-x: hidden;
 }
 .tuperware {
     display:grid;
@@ -54,7 +60,7 @@ a:hover {
     color:rgb(0, 225, 255);
     text-shadow:0 0 6px rgb(0, 225, 255);
     text-decoration:underline;
-    cursor:pointer;
+    cursor:none;
 }
 a {
     text-decoration:none;
@@ -70,5 +76,11 @@ span {
         transform:rotate(360deg);
     }
 }
-
-/* do sticky for the websites */
+#riso-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
