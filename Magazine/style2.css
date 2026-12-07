@@ -20,7 +20,11 @@ html,
 body {
     background-color: #000;
     color: #fff;
+    overflow-x: clip;
 }
+
+/* else else */
+
 
 .title {
     position:relative;
@@ -51,10 +55,14 @@ body {
 
 .title .logo {
     position: fixed;
-    top: 10px;
-    left: 7px;
+    top: 12px;
+    left: 9px;
     z-index: 10;
     display: block;
+    transform: translateX(-140%);
+    opacity: 0;
+    will-change: transform, opacity;
+    animation: logo-enter-left 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
 }
 
 .title .logo img {
@@ -62,6 +70,17 @@ body {
     width:70px;
     height:auto;
     object-fit:contain;
+}
+
+@keyframes logo-enter-left {
+    0% {
+        transform: translateX(-140%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
 }
 
 .title .hundred {
@@ -113,6 +132,9 @@ body {
     color: white;
     width: 290px;
     font-weight: bolder;
+    opacity: 0;
+    will-change: opacity, transform;
+    animation: title-fade-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.7s forwards;
 }
 
 .title h1:nth-of-type(2) {
@@ -147,6 +169,9 @@ body {
     text-align: left;
     letter-spacing: 2px;
     white-space: nowrap;
+    opacity: 0;
+    will-change: opacity, transform;
+    animation: title-fade-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1.4s forwards;
 }
 
 .title h2 .right2 {
@@ -161,6 +186,30 @@ body {
     text-align: left;
     letter-spacing: 2px;
     white-space: nowrap;
+    opacity: 0;
+    will-change: opacity, transform;
+    animation: title-fade-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1.7s forwards;
+}
+
+@keyframes title-fade-in {
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .title h1:first-of-type,
+    .title h1 .right,
+    .title h2 .right2 {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
 }
 
 .title h2 span {
@@ -328,7 +377,7 @@ body {
 .body-container .vertical-audrey {
     grid-column: 2;
     justify-self: center;
-    width: 100vw;
+    width: 100%;
     max-width: 600px;
     aspect-ratio: 4 / 5;
     object-fit: cover;
