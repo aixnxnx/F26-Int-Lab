@@ -1,3 +1,15 @@
+
+/* fonts */
+
+.source-code-pro-<uniquifier> {
+  font-family: "Source Code Pro", monospace;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* everything else */
+
 * {
     box-sizing:border-box;
     padding:0;
@@ -39,15 +51,15 @@ body {
 
 .title .logo {
     position: fixed;
-    top: 20px;
-    left: 20px;
+    top: 10px;
+    left: 7px;
     z-index: 10;
     display: block;
 }
 
 .title .logo img {
     display:block;
-    width:50px;
+    width:70px;
     height:auto;
     object-fit:contain;
 }
@@ -89,13 +101,13 @@ body {
 }
 
 .title h1:first-of-type {
-    font-family: sans-serif;
+    font-family: "Source Code Pro";
     line-height: 1.4;
     text-indent: 10px;
     font-size: 75px;
     position: relative;
     left: -32rem;
-    top: -4rem;
+    top: -5rem;
     z-index: 2;
     margin: 0;
     color: white;
@@ -129,7 +141,7 @@ body {
     bottom: 25dvh;
     z-index: 2;
     color: white;
-    font-family: sans-serif;
+    font-family: "Source Code Pro";
     font-size: 24px;
     font-weight: lighter;
     text-align: left;
@@ -143,7 +155,7 @@ body {
     bottom: 17dvh;
     z-index: 2;
     color: white;
-    font-family: sans-serif;
+    font-family: "Source Code Pro";
     font-size: 18px;
     font-weight: lighter;
     text-align: left;
@@ -179,7 +191,16 @@ body {
 
 .body-container .body p {
     font-family: monospace;
-    font-size: 18px;
+    font-size: 24px;
+    line-height: 1.65;
+    text-align: justify;
+    margin-bottom: 1.5rem;
+    color:gainsboro;
+}
+
+.body-container .body h1 {
+    font-family: "Source Code Pro";
+    font-size: 40px;
     line-height: 1.65;
     text-align: justify;
     margin-bottom: 1.5rem;
@@ -187,12 +208,21 @@ body {
 }
 
 .body-container .body .adjust {
-    letter-spacing: -0.1em;
+    letter-spacing: -0.02em;
 }
 
 .body-container .body span {
     font-family: monospace;
     font-size:47px;
+}
+
+.caption {
+    font-family: monospace;
+    color: gainsboro;
+    font-size: 14px;
+    grid-column: 1;
+    justify-self: start;
+    margin-left: 5px;
 }
 
 .body-container .left-audrey {
@@ -269,8 +299,8 @@ body {
 .space {
     width:100%;
     height:auto;
-    margin-top:20em;
-    margin-bottom: 15em;
+    margin-top:25em;
+    margin-bottom: 17em;
 }
 
 .space p {
@@ -304,4 +334,11 @@ body {
     object-fit: cover;
     object-position: center 20%;
     margin-top: 10em;
+}
+
+/* sticky  */
+
+.sticky {
+    position:sticky;
+    top:150px;
 }
