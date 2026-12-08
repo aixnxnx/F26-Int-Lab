@@ -48,6 +48,10 @@ body {
     font-size:17px;
     letter-spacing:1px;
 }
+a.carrot,
+a.carrot:hover {
+    cursor: url('carrot.png'), pointer;
+}
 h1 {
     font-family: helvetica;
     font-size:200px;
