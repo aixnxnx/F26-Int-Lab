@@ -74,6 +74,38 @@ h2 {
     grid-row:6;
     align-self:end;
     margin-bottom:25px;
+    transform: translateY(10px);
+}
+
+.star {
+    grid-column: 1;
+    grid-row: 6;
+    justify-self: start;
+    align-self: center;
+    margin-left: 25px;
+    color: black;
+}
+
+.star-spin {
+    display: inline-block;
+    line-height: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: spin 5s linear infinite;
+}
+
+.star a {
+    text-decoration: none;
+    color:black;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 

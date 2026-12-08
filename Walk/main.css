@@ -53,3 +53,34 @@ popover {
     text-align:right;
     margin-right: 3rem;
 }
+
+/* Star */
+
+.star {
+    justify-self: start;
+    align-self: center;
+    margin-left: 25px;
+    color: midnightblue;
+}
+
+.star-spin {
+    display: inline-block;
+    line-height: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: spin 5s linear infinite;
+}
+
+.star a {
+    text-decoration: none;
+    color:midnightblue;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

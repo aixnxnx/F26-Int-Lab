@@ -70,3 +70,33 @@ a {
     text-decoration:none;
     color:unset;
 }
+
+/* Star */
+
+.star {
+    text-align:right;
+    color: dimgray;
+    margin-top: 65px;
+}
+
+.star-spin {
+    display: inline-block;
+    line-height: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: spin 5s linear infinite;
+}
+
+.star a {
+    text-decoration: none;
+    color:dimgray;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
