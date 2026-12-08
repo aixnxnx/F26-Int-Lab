@@ -23,6 +23,26 @@ body {
     overflow-x: clip;
 }
 
+body {
+    transition: background-color 0.75s cubic-bezier(0.22, 1, 0.36, 1), color 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.audrey-white {
+    background-color: #fff;
+    color: #000;
+}
+
+body.audrey-white .body-container .body p,
+body.audrey-white .body-container .body h1,
+body.audrey-white .caption {
+    color: #000;
+}
+
+#audrey {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+}
+
 /* else else */
 
 
@@ -188,7 +208,7 @@ body {
     white-space: nowrap;
     opacity: 0;
     will-change: opacity, transform;
-    animation: title-fade-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1.7s forwards;
+    animation: title-fade-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1.8s forwards;
 }
 
 @keyframes title-fade-in {
@@ -257,7 +277,7 @@ body {
 }
 
 .body-container .body .adjust {
-    letter-spacing: -0.02em;
+    letter-spacing: -0.04em;
 }
 
 .body-container .body span {
@@ -347,9 +367,23 @@ body {
 
 .space {
     width:100%;
+    height:200px;
+    margin-top:2em;
+    margin-bottom: 2em;
+}
+
+.space2 {
+    width:100%;
+    height:500px;
+    margin-top:20em;
+    margin-bottom: 20em;
+}
+
+.space3 {
+    width:100%;
     height:auto;
-    margin-top:25em;
-    margin-bottom: 17em;
+    margin-top:2em;
+    margin-bottom: 2em;
 }
 
 .space p {

@@ -29,3 +29,39 @@ if (!prefersReduced && wrapper && content) {
     new ResizeObserver(setBodyHeight).observe(content);
     requestAnimationFrame(animateScroll);
 }
+
+const audreyQuoteTarget = document.getElementById("audrey");
+
+    if (audreyQuoteTarget && "IntersectionObserver" in window) {
+        const quoteObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    document.body.classList.toggle("audrey-white", entry.isIntersecting);
+                });
+            },
+            {
+                rootMargin: "-30% 0px -30% 0px",
+                threshold: 0
+            }
+        );
+
+        quoteObserver.observe(audreyQuoteTarget);
+    }
+
+    const audreyEl = document.getElementById("audrey");
+let isNearAudrey = false;
+
+if (audreyEl && "IntersectionObserver" in window) {
+    const slowZoneObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                isNearAudrey = entry.isIntersecting;
+            });
+        },
+        {
+            rootMargin: "-20% 0px -20% 0px",
+            threshold: 0
+        }
+    );
+    slowZoneObserver.observe(audreyEl);
+}
