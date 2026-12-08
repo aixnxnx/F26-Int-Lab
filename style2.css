@@ -39,6 +39,15 @@ body {
     grid-column:3;
     grid-row:2;
 }
+.sub {
+    margin-top:55px;
+    display:inline-flex;
+    flex-direction: row;
+}
+.tiny {
+    font-size:17px;
+    letter-spacing:1px;
+}
 h1 {
     font-family: helvetica;
     font-size:200px;
