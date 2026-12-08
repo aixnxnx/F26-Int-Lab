@@ -86,3 +86,35 @@ p {
     margin-left:120px;
     margin-top:10px;
 }
+
+/* Star */
+
+.star {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    color: rgb(161, 217, 83);
+    z-index: 100;
+}
+
+.star-spin {
+    display: inline-block;
+    line-height: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: spin 5s linear infinite;
+}
+
+.star a {
+    text-decoration: none;
+    color:rgb(161, 217, 83);
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
